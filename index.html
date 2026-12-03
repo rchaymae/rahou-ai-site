@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rahou AI — Intégration de l'IA pour les systèmes d'entreprise</title>
+  <meta name="description" content="Rahou AI aide les entreprises à intégrer l'IA dans leurs systèmes existants : assistants sur documents internes (RAG), IA dans les applications Java, modernisation legacy. Casablanca, Maroc.">
+  <meta property="og:title" content="Rahou AI — Intégration de l'IA pour les systèmes d'entreprise">
+  <meta property="og:description" content="Assistants IA sur vos documents, IA dans vos applications Java, modernisation legacy.">
+  <meta property="og:image" content="https://rahou-ai.com/assets/icon-512.png">
+  <meta property="og:url" content="https://rahou-ai.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Rahou AI — accueil"><img src="assets/logo.svg" alt="Rahou AI" width="150" height="36"></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#approach" data-i18n="nav.approach">Approche</a>
+      <a href="#projects" data-i18n="nav.projects">Projets</a>
+      <a href="#about" data-i18n="nav.about">À propos</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch to English">EN</button>
+      <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav.cta">Parlons de votre projet</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Intégration de l'IA · Systèmes d'entreprise</p>
+        <h1 data-i18n="hero.title">Intégrez l'IA à vos systèmes existants, en toute sécurité.</h1>
+        <p class="lead" data-i18n="hero.lead">J'aide les entreprises à mettre l'IA au service de leurs données et de leurs applications : assistants sur vos documents internes, fonctionnalités IA dans vos applications Java, et modernisation de vos systèmes legacy.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary" data-i18n="hero.cta1">Demander un pilote</a>
+          <a href="#projects" class="btn btn-ghost" data-i18n="hero.cta2">Voir les projets</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="En bref">
+        <img src="assets/icon.svg" alt="" width="56" height="56" class="hero-card-icon">
+        <ul class="facts">
+          <li><strong data-i18n="facts.1t">Ex-AWS</strong><span data-i18n="facts.1d">3 ans sur des programmes de modernisation internationaux</span></li>
+          <li><strong data-i18n="facts.2t">4+ ans</strong><span data-i18n="facts.2d">d'expérience en Java entreprise (Spring Boot, microservices)</span></li>
+          <li><strong data-i18n="facts.3t">IA appliquée</strong><span data-i18n="facts.3d">Spring AI, RAG, embeddings, agents, Amazon Bedrock</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <p class="eyebrow" data-i18n="services.eyebrow">Services</p>
+      <h2 data-i18n="services.title">Ce que je peux faire pour vous</h2>
+      <div class="cards">
+        <article class="card">
+          <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h4"/></svg>
+          <h3 data-i18n="s1.title">Assistants IA sur vos documents</h3>
+          <p data-i18n="s1.text">Un assistant qui répond aux questions de vos équipes ou de vos clients à partir de vos propres documents (procédures, contrats, FAQ), avec les sources citées.</p>
+          <p class="tags">RAG · Embeddings · Vector store</p>
+        </article>
+        <article class="card">
+          <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5 M16 7l5 5-5 5 M13.5 4l-3 16"/></svg>
+          <h3 data-i18n="s2.title">L'IA dans vos applications existantes</h3>
+          <p data-i18n="s2.text">Ajout de fonctionnalités IA dans vos applications Java : résumé, classification, extraction de données, recherche intelligente, sans tout reconstruire.</p>
+          <p class="tags">Java · Spring AI · Amazon Bedrock</p>
+        </article>
+        <article class="card">
+          <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7v7H3z M17.5 9.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0 M10 9.5h4 M6.5 13v5h11v-5"/></svg>
+          <h3 data-i18n="s3.title">Modernisation legacy assistée par l'IA</h3>
+          <p data-i18n="s3.text">Analyse et migration de systèmes anciens (COBOL, AS/400, DB2) vers des architectures Java modernes et cloud, en s'appuyant sur l'IA pour comprendre et documenter le code.</p>
+          <p class="tags">COBOL · AS/400 · Java · AWS</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow" data-i18n="approach.eyebrow">Approche</p>
+      <h2 data-i18n="approach.title">Commencer petit, livrer vite</h2>
+      <ol class="steps">
+        <li><span class="step-num">1</span><h3 data-i18n="a1.title">Échange découverte</h3><p data-i18n="a1.text">Un appel gratuit pour comprendre votre besoin, vos données et vos contraintes.</p></li>
+        <li><span class="step-num">2</span><h3 data-i18n="a2.title">Pilote de 4 à 6 semaines</h3><p data-i18n="a2.text">Un premier cas d'usage concret, avec un périmètre et un prix fixés à l'avance.</p></li>
+        <li><span class="step-num">3</span><h3 data-i18n="a3.title">Mise en production</h3><p data-i18n="a3.text">Intégration sécurisée dans votre environnement, tests et documentation.</p></li>
+        <li><span class="step-num">4</span><h3 data-i18n="a4.title">Suivi et évolution</h3><p data-i18n="a4.text">Mesure des résultats, ajustements et nouveaux cas d'usage si besoin.</p></li>
+      </ol>
+      <div class="offer">
+        <div>
+          <h3 data-i18n="offer.title">Offre de lancement</h3>
+          <p data-i18n="offer.text">Pilote à tarif réduit pour mes 3 premiers clients, en échange d'un retour d'expérience.</p>
+        </div>
+        <a href="#contact" class="btn btn-accent" data-i18n="offer.cta">En profiter</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="eyebrow" data-i18n="projects.eyebrow">Projets</p>
+      <h2 data-i18n="projects.title">Ce que je construis</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>chyCode</h3>
+          <p data-i18n="p1.text">Plateforme d'assistant de code IA (en cours) : l'utilisateur connecte un LLM et génère du code à partir de prompts en langage naturel, avec des agents qui orchestrent les tâches en plusieurs étapes.</p>
+          <p class="tags">Java · Angular · Amazon Bedrock · Strands Agents</p>
+          <a class="card-link" href="https://github.com/rchaymae/chyCode" target="_blank" rel="noopener" data-i18n="p.link">Voir sur GitHub →</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p2.title">Assistant IA & recherche sémantique</h3>
+          <p data-i18n="p2.text">API conversationnelle avec mémoire, LLM locaux et recherche sémantique de produits par embeddings : la base d'un pipeline RAG.</p>
+          <p class="tags">Spring Boot · Spring AI · Ollama · Embeddings</p>
+          <a class="card-link" href="https://github.com/rchaymae" target="_blank" rel="noopener" data-i18n="p.link">Voir sur GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Cloud Task Manager</h3>
+          <p data-i18n="p3.text">Application full-stack de gestion de tâches sur AWS, architecture event-driven, authentification sécurisée et tests d'intégration.</p>
+          <p class="tags">Spring Boot 3 · Angular 17 · AWS SQS · Cognito</p>
+          <a class="card-link" href="https://github.com/rchaymae" target="_blank" rel="noopener" data-i18n="p.link">Voir sur GitHub →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section section-alt">
+    <div class="container about">
+      <img src="assets/chaymae.jpg" alt="Chaymae Rahou" class="about-photo" width="240" height="240">
+      <div>
+        <p class="eyebrow" data-i18n="about.eyebrow">À propos</p>
+        <h2>Chaymae Rahou</h2>
+        <p data-i18n="about.p1">Ingénieure logiciel Java avec plus de 4 ans d'expérience professionnelle, dont 3 ans chez Amazon Web Services, où j'ai travaillé sur la modernisation de systèmes critiques pour des clients internationaux : Johannesburg Stock Exchange, Bancolombia Leasing et Meiji.</p>
+        <p data-i18n="about.p2">Aujourd'hui, je me consacre à l'intégration de l'IA dans les systèmes d'entreprise, en combinant mon expérience des architectures Java et du cloud avec les outils d'IA les plus récents.</p>
+        <ul class="about-meta">
+          <li data-i18n="about.m1">MSc Architecture des Systèmes d'Information — ENSA Fès</li>
+          <li data-i18n="about.m2">Arabe · Français · Anglais</li>
+          <li data-i18n="about.m3">Basée à Casablanca · Missions au Maroc et à distance</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container contact-inner">
+      <h2 data-i18n="contact.title">Un projet IA en tête ?</h2>
+      <p class="lead" data-i18n="contact.lead">Parlons de votre besoin. Premier échange gratuit et sans engagement.</p>
+      <div class="contact-actions">
+        <a href="mailto:rahou.chaymae01@gmail.com?subject=Projet%20IA" class="btn btn-accent" data-i18n="contact.email">M'écrire un email</a>
+        <a href="https://www.linkedin.com/in/chaymae-rahou-6123031b6/" target="_blank" rel="noopener" class="btn btn-ghost-light">LinkedIn</a>
+        <a href="https://github.com/rchaymae" target="_blank" rel="noopener" class="btn btn-ghost-light">GitHub</a>
+      </div>
+      <p class="contact-mail">rahou.chaymae01@gmail.com</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <img src="assets/logo-white.svg" alt="Rahou AI" width="120" height="29">
+    <p>© <span id="year">2026</span> Rahou AI · Casablanca, <span data-i18n="footer.country">Maroc</span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
